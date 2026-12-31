@@ -6,7 +6,7 @@ Seatmate is a comfort tool, not a medical one.
 
 ## Where to start
 
-- [Plan](docs/plan.md): the problem, the core loop (before, in the air, after), v1 scope and open questions
+- [Plan](docs/plan.md): the problem, the core loop (before, in the air, after), remembering past flights, v1 scope and open questions
 - [Companion guidelines](docs/companion-guidelines.md): how the companion and the pilot voice should talk, and what they never do
 - [Data model](docs/data-model.md): what each flight records, with an [illustrative sample flight](docs/sample-data/first-flight.json)
 - [Next steps](docs/next-steps.md): the checklist for getting the build going
